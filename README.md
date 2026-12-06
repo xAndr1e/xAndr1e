@@ -75,7 +75,7 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="https://andrie-elbambuena-rjudcj2ss-xandr1es-projects.vercel.app/">
+<a href="https://https://dries-portfolio.vercel.app/">
 <img src="https://skillicons.dev/icons?i=vercel" />
 </a>
 
