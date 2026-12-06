@@ -75,7 +75,7 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="https://https://dries-portfolio.vercel.app/">
+<a href="https://dries-portfolio.vercel.app/">
 <img src="https://skillicons.dev/icons?i=vercel" />
 </a>
 
