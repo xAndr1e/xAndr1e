@@ -87,7 +87,7 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
 📧 **Email:** [andrie.elbambuena1221@gmail.com](mailto:andrie.elbambuena1221@gmail.com)
 
 🌐 **Portfolio:**
-https://andrie-elbambuena-rjudcj2ss-xandr1es-projects.vercel.app/
+https://dries-portfolio.vercel.app/
 
 💼 **LinkedIn:**
 https://www.linkedin.com/in/a-elbambuena/
