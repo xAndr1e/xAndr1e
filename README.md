@@ -8,15 +8,11 @@ i like building things that make my life less miserable
 
 ### about me
 
-i'm a broke **4th-year information systems student**, freelance full-stack developer, and aspiring software engineer who enjoys building practical software that solves real-world problems.
+i'm a broke **4th-year information systems student**, freelance full-stack developer who has no luck finding a client :v, and aspiring software engineer who enjoys building practical software that solves real-world problems.
 
-i've worked on projects ranging from **school management systems** to **inventory and sales applications** for small businesses. i enjoy taking an idea from planning and database design all the way to development and deployment.
+currently brainstorming possible project that could personally help me in my daily life and possibly others too (hopefully)
 
-i'm currently exploring software architecture, system design, and modern web technologies, with a growing interest in building scalable and maintainable applications.
-
-outside of school, i enjoy developing personal projects, experimenting with new technologies, and improving my skills through hands-on experience.
-
-currently looking for **software engineering internships**, **entry-level developer roles**, and opportunities to collaborate on meaningful projects.
+looking for an internship or an junior level engineering position in order to gain knowledge, connection, and experience (money too)
 
 ### tech stack
 
