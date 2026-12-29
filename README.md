@@ -50,18 +50,20 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
 
 ### connect with me
 
-<a href="mailto:andrie.elbambuena1221@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-<a href="https://www.linkedin.com/in/a-elbambuena/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-<a href="https://dries-portfolio.vercel.app/">
-<img src="https://skillicons.dev/icons?i=vercel" />
-</a>
-<a href="https://instagram.com/">
-<img src="https://skillicons.dev/icons?i=instagram" />
-</a>
+<p align="left">
+  <a href="mailto:andrie.elbambuena1221@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/a-elbambuena/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://dries-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
 [Email](mailto:andrie.elbambuena1221@gmail.com) •
 [Portfolio](https://dries-portfolio.vercel.app/) •
