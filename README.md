@@ -8,7 +8,7 @@ i like building things that make my life less miserable
 
 ### about me
 
-i'm a broke **4th-year information systems student**, freelance full-stack developer who has no luck finding a client :v, and aspiring software engineer who enjoys building practical software that solves real-world problems.
+i'm a broke **4th-year information systems student**, and aspiring software engineer who enjoys building practical software that solves real-world problems.
 
 currently brainstorming possible project that could personally help me in my daily life and possibly others too (hopefully)
 
