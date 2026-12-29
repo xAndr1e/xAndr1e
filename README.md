@@ -1,99 +1,80 @@
-# Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+<table>
+<tr>
+<td width="65%" valign="top">
 
-<h3>I'm Andrie Elbambuena</h3>
+<h1>I'm Andrie Elbambuena</h1>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=false&vCenter=true&width=650&lines=Aspiring+Full+Stack+Web+Developer;Aspiring+Software+Engineer;Building+modern+web+applications;Always+learning+something+new" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=3B82F6&center=false&vCenter=true&width=400&lines=Aspiring+Full+Stack+Developer;Aspiring+Software+Engineer;Building+modern+web+apps;Always+learning+something+new" />
 
----
-
-### 👨‍💻 About Me
+### about me
 
 I'm an **Information Systems student** with a strong interest in building modern web applications that solve real-world problems.
 
-I'm currently looking for **internship opportunities**, **entry-level software engineering roles**, and opportunities to collaborate on meaningful projects where I can continue growing as a developer.
+I'm currently looking for **internship opportunities**, **entry-level software engineering roles**, and opportunities to collaborate on meaningful projects.
 
 I enjoy turning ideas into reliable, scalable software while continuously learning new technologies and improving my problem-solving skills.
 
----
+### current focus
 
-### 🚀 Current Focus
+- Learning **Next.js** and **TypeScript**
+- Building full-stack web applications
+- Improving software architecture and best practices
+- Preparing for internships and software engineering roles
 
-* 🌱 Learning **Next.js**, and **TypeScript**
-* 💻 Building full-stack web applications
-* 📚 Improving software architecture and best practices
-* 🎯 Preparing for internships and software engineering roles
+### tech stack
 
----
+**Frontend**
 
-### 🛠 Tech Stack
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,tailwind" />
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat&logo=tailwindcss&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
-</p>
+**Backend**
 
----
+<img src="https://skillicons.dev/icons?i=php,nodejs,express" />
 
-### 💼 Looking For
+**Database**
 
-* Software Engineering Internship
-* Full Stack Development Internship
-* Entry-Level Web Developer Roles
-* Open Source Collaboration
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" />
 
----
+**Tools & Deployment**
 
-### 📫 Connect With Me
+<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode" />
 
-<p align="left">
+### looking for
+
+- Software Engineering Internship
+- Full Stack Development Internship
+- Entry-Level Web Developer Roles
+- Open Source Collaboration
+
+### connect with me
+
 <a href="mailto:andrie.elbambuena1221@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
-
-<a href="https://www.linkedin.com/in/a-elbambuena/?locale=en">
+<a href="https://www.linkedin.com/in/a-elbambuena/">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
-
 <a href="https://dries-portfolio.vercel.app/">
 <img src="https://skillicons.dev/icons?i=vercel" />
 </a>
-
 <a href="https://instagram.com/">
 <img src="https://skillicons.dev/icons?i=instagram" />
 </a>
+
+[Email](mailto:andrie.elbambuena1221@gmail.com) •
+[Portfolio](https://dries-portfolio.vercel.app/) •
+[LinkedIn](https://www.linkedin.com/in/a-elbambuena/)
+
+</td>
+
+<td width="35%" align="center" valign="middle">
+
+<img src="YOUR_IMAGE_URL_HERE" width="280" />
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <b>Building • Learning • Growing</b>
 </p>
-
-📧 **Email:** [andrie.elbambuena1221@gmail.com](mailto:andrie.elbambuena1221@gmail.com)
-
-🌐 **Portfolio:**
-https://dries-portfolio.vercel.app/
-
-💼 **LinkedIn:**
-https://www.linkedin.com/in/a-elbambuena/
-
----
-
-```
-      🎮 Pixel Mode: ON
-
-      ░█▀▄░█▀▀░█░█
-      ░█░█░█▀▀░▀▄▀
-      ░▀▀░░▀▀▀░░▀
-
-     Building • Learning • Growing
-```
