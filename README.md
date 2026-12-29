@@ -2,20 +2,24 @@
 <tr>
 <td width="65%" valign="top">
 
-<h1>I'm Andrie Elbambuena</h1>
+<h1>i'm andrie elbambuena</h1>
 
 ### about me
 
-I'm an **Information Systems student** with a strong interest in building modern web applications that solve real-world problems.
+i'm a **4th-year information systems student**, freelance full-stack developer, and aspiring software engineer who enjoys building practical software that solves real-world problems.
 
-I'm currently looking for **internship opportunities**, **entry-level software engineering roles**, and opportunities to collaborate on meaningful projects.
+i've worked on projects ranging from **school management systems** to **inventory and sales applications** for small businesses. i enjoy taking an idea from planning and database design all the way to development and deployment.
 
-I enjoy turning ideas into reliable, scalable software while continuously learning new technologies and improving my problem-solving skills.
+i'm currently exploring software architecture, system design, and modern web technologies, with a growing interest in building scalable and maintainable applications.
+
+outside of school, i enjoy developing personal projects, experimenting with new technologies, and improving my skills through hands-on experience.
+
+currently looking for **software engineering internships**, **entry-level developer roles**, and opportunities to collaborate on meaningful projects.
 
 ### tech stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" /> 
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
