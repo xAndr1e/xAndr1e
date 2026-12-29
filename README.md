@@ -14,13 +14,6 @@ I'm currently looking for **internship opportunities**, **entry-level software e
 
 I enjoy turning ideas into reliable, scalable software while continuously learning new technologies and improving my problem-solving skills.
 
-### current focus
-
-- Learning **Next.js** and **TypeScript**
-- Building full-stack web applications
-- Improving software architecture and best practices
-- Preparing for internships and software engineering roles
-
 ### tech stack
 
 <p align="left">
@@ -40,13 +33,6 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
 </p>
-
-### looking for
-
-- Software Engineering Internship
-- Full Stack Development Internship
-- Entry-Level Web Developer Roles
-- Open Source Collaboration
 
 ### connect with me
 
