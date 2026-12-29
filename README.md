@@ -4,8 +4,6 @@
 
 <h1>I'm Andrie Elbambuena</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=3B82F6&center=false&vCenter=true&width=400&lines=Aspiring+Full+Stack+Developer;Aspiring+Software+Engineer;Building+modern+web+apps;Always+learning+something+new" />
-
 ### about me
 
 I'm an **Information Systems student** with a strong interest in building modern web applications that solve real-world problems.
