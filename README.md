@@ -71,10 +71,8 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
 
 </td>
 
-<td width="35%" align="center" valign="middle">
-
-  <img src="./download.png" width="300" />
-
+<td width="35%" height="100%" align="center" valign="top">
+  <img src="./download.png" width="100%" height="100%" />
 </td>
 </tr>
 </table>
