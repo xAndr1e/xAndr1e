@@ -73,7 +73,7 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./download.png" width="280" />
+  <img src="./download.png" width="300" />
 
 </td>
 </tr>
