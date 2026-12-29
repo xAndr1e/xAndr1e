@@ -29,8 +29,6 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
 
 ### 🛠 Tech Stack
 
-### 🛠 Tech Stack
-
 <p align="left">
   <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
@@ -48,6 +46,7 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
 </p>
+
 ---
 
 ### 💼 Looking For
