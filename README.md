@@ -73,7 +73,7 @@ I enjoy turning ideas into reliable, scalable software while continuously learni
 
 <td width="35%" align="center" valign="middle">
 
-<img src="[https://ph.pinterest.com/pin/971159107170782355/]" width="280" />
+<img src="https://ph.pinterest.com/pin/971159107170782355/" width="280" />
 
 </td>
 </tr>
