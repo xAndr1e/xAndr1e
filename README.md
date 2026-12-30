@@ -4,11 +4,13 @@
 
 <h1>i'm andrie elbambuena</h1>
 
-i like building things that make my life less miserable 
-
 ### about me
 
-i'm a broke **4th-year information systems student**, and aspiring software engineer who enjoys builds fun and useful (i think) software that helps others 
+i like building things that make my life less miserable 
+
+i'm a broke **4th-year information systems student**, and aspiring software engineer who enjoys builds fun and useful (i think) software that helps others
+
+a bit inconsistent when it comes to coding cuz laziness but once in the zone i always forget to eat and take a bath
 
 currently brainstorming possible project that could personally help me in my daily life and possibly others too (hopefully)
 
